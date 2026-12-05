@@ -1,6 +1,6 @@
-# 直播监控平台
+# 大冰的小屋 · 直播监控平台
 
-**大冰的小屋** · 自媒体系统
+[大冰的小屋 · 直播监控平台（GitHub Pages）](https://minhnghia10444-cell.github.io/xiaowu-live-monitor/) · [大冰的小屋 · 直播监控平台（WorkBuddy）](https://www.workbuddy.link/p/sUwCrDdwGOu8raO2rnfQb6)
 
 macOS 本地录制台，支持单独或同时打开抖音、快手直播标签页，录制画面和声音，对可见直播数据和弹幕做本机 OCR。新增录制历史，按平台筛选本机最近 60 场，显示录制状态、开录时间和时长，可直接打开单场目录。
 
